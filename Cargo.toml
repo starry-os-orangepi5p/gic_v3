@@ -1,0 +1,11 @@
+[package]
+name = "arm-gicv3"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tock-registers = "0.9"
+aarch64-cpu = "9.4"
+
+[features]
+default = []
